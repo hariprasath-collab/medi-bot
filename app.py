@@ -17,11 +17,11 @@ def chat(req: ChatRequest):
             config={"configurable": {"session_id": req.session_id}}
         )
 
-        print("✅ RESPONSE:", response)
+        print(" RESPONSE:", response)
 
         return {"response": response.content}
 
     except Exception as e:
         import traceback
-        traceback.print_exc()   # 🔥 FULL ERROR
+        traceback.print_exc()  
         return {"error": str(e)}
